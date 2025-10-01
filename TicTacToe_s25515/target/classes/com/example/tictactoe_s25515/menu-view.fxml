@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/11.0.2"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.tictactoe_s25515.menuController">
+   <Button fx:id="startFriend" layoutX="220.0" layoutY="104.0" mnemonicParsing="false" onAction="#playFriend"
+           prefHeight="85.0" prefWidth="138.0" text="Play with friend"/>
+</AnchorPane>
